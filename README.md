@@ -6,7 +6,7 @@
 
 | 사용하는 곳 | 방법 | 처음 한 번 | RULES.md를 고친 뒤 |
 |---|---|---|---|
-| 맥·윈도우 Claude Code (모든 폴더) | `luna-rules` 플러그인이 세션 시작 때 GitHub의 최신 `RULES.md`를 불러옴 | 기기마다 아래 설치 | 자동 (다음 세션부터) |
+| 맥·윈도우 Claude Code (모든 폴더) | `rena-rules` 플러그인이 세션 시작 때 GitHub의 최신 `RULES.md`를 불러옴 | 기기마다 아래 설치 | 자동 (다음 세션부터) |
 | 클라우드 세션 | 저장소의 `.claude/settings.json` SessionStart 훅 | 저장소마다 훅 한 줄 | 자동 |
 | claude.ai 채팅·코워크 | 개인 선호도의 지시 한 줄 | 완료 | 할 일 없음 |
 
@@ -16,12 +16,12 @@ Claude Code 안에서:
 
 ```
 /plugin marketplace add fleurien003/claude-rules
-/plugin install luna-rules@claude-rules
+/plugin install rena-rules@claude-rules
 /plugin install duckdb-skills@claude-rules
 /plugin install last30days@claude-rules
 ```
 
-- `luna-rules`: 공통 규칙 + 공통 스킬(`/luna-rules:stop-slop` 한국어판, `/luna-rules:browser-use`, `/luna-rules:save` 작업 저장, `/luna-rules:go` 이어받기, `/luna-rules:done` 끝난 세션 커밋·배포)
+- `rena-rules`: 공통 규칙 + 공통 스킬(`/rena-rules:stop-slop` 한국어판, `/rena-rules:browser-use`, `/rena-rules:save` 작업 저장, `/rena-rules:go` 이어받기, `/rena-rules:done` 끝난 세션 커밋·배포)
 - `duckdb-skills`, `last30days`: 원본 저장소에서 바로 받아 설치 (선택)
 - 스킬 추가·수정 후 반영하려면 `/plugin` → Marketplaces → claude-rules → Enable auto-update를 켜 둔다.
 
